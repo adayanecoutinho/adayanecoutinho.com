@@ -68,8 +68,8 @@ export const en = {
         solution:
           "A personal memory service exposed over MCP. Health records come first; other domains, like training methodology, live side by side, and each client only sees the domains it was granted. Every answer cites its source, and anything an AI extracts stays pending until I confirm it. The public demo uses fictional data only.",
         result:
-          "Phase 1 of 4 complete: real records running on my server with off-site backups. Retrieval evaluation on every push: 23/23 gating cases on the public set, 17/17 on the private set with real data, 0 scope violations. 58 tests and 14 architecture decision records.",
-        stack: ["Python", "MCP", "SQLite FTS5", "Git"],
+          "In personal use from the phone since November 2026: a photographed prescription becomes a pending record, I confirm it, and I can later ask what is still open. Retrieval evaluation on every push: 31/31 gating cases, 0 scope violations, MRR 0.981. Off-site backup restored with real data in 64 seconds, uptime alerts, 20 architecture decision records.",
+        stack: ["Python", "MCP", "OAuth", "SQLite FTS5", "Git"],
         links: [
           {
             label: "GitHub",
